@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # hello_world
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# lab2-Flutter-hello-word-application
+it is the beginning and introduction of using flutter 
+>>>>>>> fc45035e8f55c0a67f81d3f0f90359aa2fc915e2
