@@ -25,26 +25,13 @@ class HelloHomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Hello World'),
-      ),
+      backgroundColor: Colors.cyan,
       body: const Center(
         child: Text(
           'Hello World',
-          style: TextStyle(fontSize: 32),
+          style: TextStyle(fontSize: 48, fontWeight: FontWeight.bold, color: Colors.white),
         ),
       ),
     );
   }
-
-  @override
-  State<MyHomePage> createState() => _MyHomePageState();
-}
-
-class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
-
-  void _incrementCounter() {
-    setState(() {
-      // This call to setState tells the Flutter framework that something has
 }
